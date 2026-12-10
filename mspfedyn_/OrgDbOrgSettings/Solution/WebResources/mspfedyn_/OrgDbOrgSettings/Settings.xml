@@ -322,6 +322,12 @@
     supportUrl="https://learn.microsoft.com/en-us/power-platform/admin/orgdborgsettings" 
     urlTitle="OrgDBOrgSettings" 
     description="Default: &lt;b&gt;false&lt;/b&gt;. When set to &lt;b&gt;true&lt;/b&gt;, the original sender / To / Cc / Bcc activity-party data (AddressUsed, PartyIdName) on existing email activities is preserved when a party record's (contact, systemuser, queue, etc.) email address or name is later changed. By default the platform cascades the new address/name down to all activity parties, including the parties on historical emails, which can retroactively change the recorded recipients on old emails. &lt;b&gt;Note:&lt;/b&gt; this is not retroactive (it only affects address/name changes made after the setting is enabled) and also requires the platform flag AllowPreserveEmailSenderRecipientParties (true by default)." />
+  <!--
+    Proposed setting: inactive until the minimum supported released server build is verified.
+    Replace VERIFIED_MINIMUM_RELEASED_BUILD and remove this comment wrapper only after verification.
+    Number is the editor's datatype for integer settings. This proposal does not establish release availability.
+    <orgSetting minSupportedVersion="VERIFIED_MINIMUM_RELEASED_BUILD" maxSupportedVersion="9.999.9999.9999" name="EmailRecordTrackingOptions" isOrganizationAttribute="false" min="0" max="3" defaultValue="2" settingType="Number" supportUrl="" urlTitle="" description="Integer bitmask for case-number email tracking. Default: 2. Bits: Enabled = 1; Subject = 2. Values: 0 = disabled (legacy behavior); 1 = enabled without issuing a new case subject marker; 2 = disabled with subject preference; 3 = enabled with a case subject marker in the format CRM:CASE:&lt;ticketnumber&gt;. Case-number tracking is subject-only; email body tracking is not supported. Requires a server version that supports this setting and platform feature availability; availability is not guaranteed on every on-premises build. Disabling new marker issuance does not disable correlation to previously issued markers while the feature remains available." />
+  -->
 </defaultOrgSettings>
 
 
